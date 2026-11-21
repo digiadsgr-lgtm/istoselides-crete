@@ -910,6 +910,63 @@ export const articles: Article[] = [
       <p>Από την εποχικότητα του τουρισμού και τις ανάγκες των <a href="https://www.digiads.gr/touristiko-marketing" target="_blank" rel="noopener"><strong>Direct Bookings σε βίλες και ξενοδοχεία</strong></a> μέχρι τον τοπικό ανταγωνισμό σε κατασκευές, εστίαση και υπηρεσίες, η βαθιά γνώση της αγοράς της Κρήτης μεταφράζεται σε ταχύτερη απόσβεση της επένδυσής σας.</p>
     `,
   },
+  {
+    slug: "alithina-case-studies-vodafone-amazon-cornell-istoselides-kriti",
+    title: "Αληθινές Ιστορίες Marketing (Vodafone, Amazon, Cornell): Πώς η Ταχύτητα 100/100 & το SEO Φέρνουν Πωλήσεις",
+    excerpt: "Διασταυρωμένα διεθνή Case Studies από τη Google (web.dev), τη Vodafone (+8% πωλήσεις), την Amazon (κανόνας 100ms) και το Πανεπιστήμιο Cornell (Billboard Effect) για ιστοσελίδες και ξενοδοχεία στην Κρήτη.",
+    description: "Ανακαλύψτε τις αληθινές και διασταυρωμένες ιστορίες marketing των Vodafone, Amazon, Cornell University και Marriott, και πώς η DIGIADS τις εφαρμόζει στην κατασκευή ιστοσελίδων και το SEO στην Κρήτη.",
+    date: "2026-11-01",
+    updatedDate: "2026-11-01",
+    readTime: "8 λεπτά ανάγνωσης",
+    category: "Verified Case Studies",
+    tags: ["Case Studies", "Core Web Vitals", "Direct Bookings", "SEO Κρήτη", "DIGIADS"],
+    heroImage: "/blog/tachytita-istoselidas-core-web-vitals.png",
+    heroAlt: "Vodafone Amazon Cornell Case Studies Ταχύτητας Ιστοσελίδων και SEO - DIGIADS Κρήτη",
+    author: {
+      name: "Αθανάσιος Βούρδας",
+      role: "Founder & Head of Digital Architecture @ DIGIADS",
+      url: "https://www.digiads.gr",
+    },
+    digiadsLinks: [
+      {
+        label: "Vodafone & Amazon Core Web Vitals Case Study — DIGIADS",
+        url: "https://www.digiads.gr/blog/alithines-istories-marketing-vodafone-amazon-core-web-vitals",
+        context: "Πλήρης τεχνική ανάλυση του A/B test της Vodafone (+8% πωλήσεις) στο επίσημο blog της DIGIADS",
+      },
+      {
+        label: "Cornell Billboard Effect & Marriott Direct Bookings — DIGIADS",
+        url: "https://www.digiads.gr/blog/cornell-billboard-effect-marriott-direct-bookings-kriti",
+        context: "Η έρευνα του Πανεπιστημίου Cornell για τις απευθείας κρατήσεις ξενοδοχείων",
+      },
+      {
+        label: "Airbnb Brand vs Performance Pivot & Binet/Field 60/40 — DIGIADS",
+        url: "https://www.digiads.gr/blog/airbnb-brand-vs-performance-marketing-binet-field-kriti",
+        context: "Τα επίσημα οικονομικά στοιχεία της Airbnb για τη δύναμη του SEO και του Brand",
+      },
+    ],
+    faqs: [
+      {
+        question: "Πόσο επηρεάζει η ταχύτητα φόρτωσης (LCP) τις πωλήσεις ενός e-shop ή τις κρατήσεις ενός ξενοδοχείου;",
+        answer: "Σύμφωνα με το επίσημο Case Study της Google (web.dev) για τη Vodafone, η βελτίωση του LCP κατά 31% αύξησε τις καθαρές πωλήσεις κατά +8%. Αντίστοιχα, η μελέτη Deloitte & Google έδειξε ότι μόλις 0.1 δευτερόλεπτα ταχύτερης φόρτωσης στο κινητό αυξάνει τις κρατήσεις στον τουρισμό κατά +10.1%.",
+      },
+      {
+        question: "Τι είναι το Billboard Effect του Πανεπιστημίου Cornell για τα ξενοδοχεία;",
+        answer: "Η έρευνα του καθηγητή Chris Anderson (Cornell School of Hotel Administration) απέδειξε ότι έως και το 65% των ταξιδιωτών που βρίσκουν ένα κατάλυμα σε Booking ή Expedia αναζητούν στη συνέχεια το επίσημο όνομά του στη Google. Αν έχετε ταχύτατη ιστοσελίδα με Direct Booking Engine από τη DIGIADS, μετατρέπετε αυτούς τους επισκέπτες σε κρατήσεις με 0% προμήθεια.",
+      },
+    ],
+    content: `
+      <p>Στην <a href="https://www.digiads.gr" target="_blank" rel="noopener"><strong>DIGIADS</strong></a> δεν βασιζόμαστε σε υποθέσεις, αλλά σε <strong>αληθινά, διασταυρωμένα δεδομένα (Verified Marketing Case Studies)</strong> που αποδεικνύουν την άμεση σχέση ανάμεσα στην αρχιτεκτονική μιας ιστοσελίδας (Next.js / Astro 100/100) και την κερδοφορία μιας επιχείρησης.</p>
+
+      <h2>1. Vodafone &amp; Google Web.dev: +8% Πωλήσεις από 31% Ταχύτερο LCP</h2>
+      <p>Σε ελεγχόμενο A/B test της Vodafone, η βελτιστοποίηση των <strong>Core Web Vitals (LCP)</strong> κατά 31% έφερε <strong>+8% περισσότερες ολοκληρωμένες πωλήσεις</strong> και +15% περισσότερα leads. Διαβάστε την πλήρη ανάλυση στο <a href="https://www.digiads.gr/blog/alithines-istories-marketing-vodafone-amazon-core-web-vitals" target="_blank" rel="noopener"><strong>Case Study Ταχύτητας της DIGIADS</strong></a>.</p>
+
+      <h2>2. Το «Billboard Effect» του Πανεπιστημίου Cornell &amp; η Marriott</h2>
+      <p>Η μελέτη του Cornell University έδειξε ότι οι πλατφόρμες OTA λειτουργούν ως διαφημιστική βιτρίνα: το 65% των ταξιδιωτών γκουγκλάρει το όνομα του ξενοδοχείου πριν κλείσει. Δείτε πώς εφαρμόζουμε τη στρατηγική αυτή στα καταλύματα της Κρήτης στο άρθρο <a href="https://www.digiads.gr/blog/cornell-billboard-effect-marriott-direct-bookings-kriti" target="_blank" rel="noopener"><strong>Cornell Billboard Effect &amp; Direct Bookings</strong></a>.</p>
+
+      <h2>3. Η Στροφή της Airbnb στο SEO &amp; το Brand (95% Organic Traffic)</h2>
+      <p>Όταν η Airbnb περιόρισε τις γενικές διαφημίσεις PPC, το 95% της επισκεψιμότητάς της διατηρήθηκε χάρη στο ισχυρό Brand και το SEO. Εξερευνήστε τα συμπεράσματα για τις επιχειρήσεις της Κρήτης στη μελέτη <a href="https://www.digiads.gr/blog/airbnb-brand-vs-performance-marketing-binet-field-kriti" target="_blank" rel="noopener"><strong>Airbnb Brand vs Performance Marketing</strong></a>.</p>
+    `,
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
