@@ -6,14 +6,14 @@ import { Footer } from "@/components/Footer";
 import { ArrowUpRight, Clock, Sparkles, BookOpen, ExternalLink } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Άρθρα & Οδηγοί Web Design, SEO & Digital Marketing Κρήτη | Istoselides Rethymno by DIGIADS",
+  title: "Οδηγοί για ιστοσελίδες στην Κρήτη: κόστος, SEO, κρατήσεις | Ιστοσελίδες Κρήτη",
   description:
-    "Εξειδικευμένα άρθρα, μελέτες περίπτωσης και οδηγοί για Κατασκευή Ιστοσελίδων, E-shop, Local SEO, Direct Bookings Ξενοδοχείων και Google/Meta Ads στο Ρέθυμνο και την Κρήτη.",
+    "Πρακτικοί οδηγοί για επιχειρήσεις στην Κρήτη: κόστος ιστοσελίδας και e-shop, επιλογή συνεργάτη, Local SEO, απευθείας κρατήσεις για καταλύματα και διαφήμιση.",
   alternates: {
     canonical: "https://istoselides-crete.gr/arthra",
   },
   openGraph: {
-    title: "Knowledge Hub — Άρθρα Web Design, SEO & Digital Marketing | DIGIADS Network",
+    title: "Οδηγοί για ιστοσελίδες στην Κρήτη | Ιστοσελίδες Κρήτη",
     description:
       "Πρακτικοί οδηγοί για επιχειρήσεις, ξενοδοχεία, βίλες και e-shop στην Κρήτη από την ομάδα της DIGIADS.",
     url: "https://istoselides-crete.gr/arthra",
@@ -71,26 +71,26 @@ export default function BlogArchive() {
         <div className="max-w-4xl mb-16">
           <div className="inline-flex items-center gap-3 px-4 py-1.5 rounded-full border border-[#00d9ff]/30 bg-[#00d9ff]/5 text-[#00d9ff] text-xs font-mono uppercase tracking-[0.25em] mb-6">
             <Sparkles size={14} />
-            <span>DIGIADS Knowledge Hub · Κρήτη</span>
+            <span>Οδηγοί · Κρήτη</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-black text-white font-montserrat mb-6 tracking-tight leading-[1.05]">
-            Στρατηγικοί Οδηγοί{" "}
+            Οδηγοί για{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] via-white to-[#FFBF00]">
-              Web Design, SEO &amp; Growth.
+              ιστοσελίδες στην Κρήτη.
             </span>
           </h1>
 
           <p className="text-slate-400 text-lg md:text-xl font-light leading-relaxed">
-            Αναλυτικές μελέτες, οδηγοί τιμών και τεχνικά playbooks για επιχειρήσεις, ξενοδοχεία, βίλες και e-shops σε{" "}
-            <strong className="text-white font-medium">Ρέθυμνο, Χανιά, Ηράκλειο και Λασίθι</strong> — με την υπογραφή της{" "}
+            Οδηγοί τιμών και πρακτικές συμβουλές για επιχειρήσεις, ξενοδοχεία, βίλες και e-shop σε{" "}
+            <strong className="text-white font-medium">Ρέθυμνο, Χανιά, Ηράκλειο και Λασίθι</strong> · τους γράφει η{" "}
             <a
               href="https://www.digiads.gr"
               target="_blank"
               rel="noopener"
               className="text-[#00d9ff] hover:text-[#FFBF00] underline underline-offset-4 font-semibold transition-colors"
             >
-              DIGIADS Digital Marketing Agency
+              DIGIADS
             </a>
             .
           </p>
@@ -223,10 +223,10 @@ export default function BlogArchive() {
               <div>
                 <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.25em] text-[#FFBF00] mb-3">
                   <BookOpen size={14} />
-                  <span>Επίσημο Δίκτυο DIGIADS.GR</span>
+                  <span>Από την DIGIADS</span>
                 </div>
                 <h2 className="text-2xl sm:text-4xl font-black text-white font-montserrat tracking-tight">
-                  Εξερευνήστε τους Κεντρικούς Κόμβους της DIGIADS
+                  Οι υπηρεσίες της DIGIADS
                 </h2>
               </div>
               <a
