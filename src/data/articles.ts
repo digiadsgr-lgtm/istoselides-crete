@@ -281,7 +281,7 @@ export const articles: Article[] = [
   {
     slug: "direct-bookings-xenodocheia-villes-kriti",
     title: "Direct Bookings για Ξενοδοχεία & Βίλες στην Κρήτη: Πώς να Μειώσετε την Εξάρτηση από Booking & Airbnb",
-    excerpt: "Πώς τα καταλύματα και οι luxury βίλες σε Ρέθυμνο, Χανιά και Ηράκλειο αυξάνουν τις απευθείας κρατήσεις έως +340% και κερδίζουν πίσω τις προμήθειες 15%-20% των OTAs.",
+    excerpt: "Πώς τα καταλύματα και οι luxury βίλες σε Ρέθυμνο, Χανιά και Ηράκλειο αυξάνουν τις απευθείας κρατήσεις και κερδίζουν πίσω τις προμήθειες 15%-20% των OTAs.",
     description: "Στρατηγικός οδηγός Direct Bookings για ξενοδοχεία και βίλες στην Κρήτη. Μειώστε τις προμήθειες Booking/Airbnb με custom ξενοδοχειακό web design και performance marketing από την DIGIADS.",
     date: "2026-09-04",
     updatedDate: "2026-10-20",
@@ -325,7 +325,7 @@ export const articles: Article[] = [
     content: `
       <p>Η Κρήτη υποδέχεται εκατομμύρια επισκέπτες υψηλής αγοραστικής δύναμης κάθε χρόνο. Ωστόσο, η πλειοψηφία των ιδιοκτητών βιλών και boutique ξενοδοχείων σε Ρέθυμνο, Χανιά, Ηράκλειο και Άγιο Νικόλαο παραχωρεί το <strong>15% έως 22% του συνολικού της τζίρου</strong> σε προμήθειες προς την Booking.com, την Airbnb και την Expedia.</p>
 
-      <p>Στο τμήμα <a href="https://www.digiads.gr/touristiko-marketing" target="_blank" rel="noopener"><strong>Tourism &amp; Hospitality Marketing της DIGIADS</strong></a>, σχεδιάζουμε αυτόνομα ψηφιακά οικοσυστήματα που μετατρέπουν το κατάλυμά σας σε ανεξάρτητο Brand με <strong>+340% αύξηση στις απευθείας κρατήσεις (Direct Bookings)</strong>.</p>
+      <p>Στο τμήμα <a href="https://www.digiads.gr/touristiko-marketing" target="_blank" rel="noopener"><strong>Tourism &amp; Hospitality Marketing της DIGIADS</strong></a>, σχεδιάζουμε αυτόνομα ψηφιακά οικοσυστήματα που μετατρέπουν το κατάλυμά σας σε ανεξάρτητο Brand με <strong>περισσότερες απευθείας κρατήσεις (Direct Bookings)</strong>.</p>
 
       <h2>1. Το «Billboard Effect» και Γιατί Χάνετε Κρατήσεις την Τελευταία Στιγμή</h2>
       <p>Γνωρίζατε ότι το <strong>64% των Ευρωπαίων ταξιδιωτών</strong> που βρίσκουν μια βίλα ή ένα ξενοδοχείο στην Booking ή στην Airbnb, ανοίγουν αμέσως νέα καρτέλα στη Google και αναζητούν το όνομα του καταλύματος;</p>
