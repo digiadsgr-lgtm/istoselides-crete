@@ -15,10 +15,10 @@ const homeFaqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Γιατί να επιλέξω την DIGIADS & το Istoselides-Rethymno.gr για την κατασκευή της ιστοσελίδας μου;",
+      name: "Τι είναι αυτός ο οδηγός και ποιος τον γράφει;",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Στην DIGIADS αναπτύσσουμε custom Headless ιστοσελίδες με Next.js και Astro, εξασφαλίζοντας 100/100 Google Lighthouse Performance, χρόνο φόρτωσης κάτω από 0.8 δευτερόλεπτα, απροσπέλαστη ασφάλεια και εγγενές Technical SEO που σας φέρνει στην 1η σελίδα της Google.",
+        text: "Είναι ένας πρακτικός οδηγός για επιχειρήσεις στην Κρήτη που σκέφτονται νέα ιστοσελίδα ή e-shop: τι κοστίζει, τι να ζητήσετε και πώς ελέγχετε ταχύτητα και SEO. Τον γράφει η DIGIADS, γραφείο ψηφιακού marketing στο Ρέθυμνο (www.digiads.gr).",
       },
     },
     {
@@ -34,15 +34,15 @@ const homeFaqSchema = {
       name: "Πώς βοηθάτε ξενοδοχεία και βίλες στην Κρήτη να αυξήσουν τις απευθείας κρατήσεις (Direct Bookings);",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Συνδυάζουμε ultra-fast πολυγλωσσική ιστοσελίδα με Booking Engine, κινηματογραφικό 4K Drone Video, International Hotel SEO και στοχευμένες καμπάνιες Google Ads & Meta Retargeting μέσω της DIGIADS, μειώνοντας την εξάρτηση από Booking και Airbnb.",
+        text: "Με γρήγορη, πολύγλωσση ιστοσελίδα με σύστημα κρατήσεων, καλές φωτογραφίες και βίντεο, SEO για τις ξένες αγορές και στοχευμένες διαφημίσεις σε Google και Meta. Ο στόχος είναι λιγότερη εξάρτηση από Booking και Airbnb.",
       },
     },
     {
       "@type": "Question",
-      name: "Αναλαμβάνετε το SEO, τα Google Ads και τα Social Media μετά την κατασκευή της ιστοσελίδας;",
+      name: "Ποιος μπορεί να αναλάβει την ιστοσελίδα, το SEO και τις διαφημίσεις μου;",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Ναι! Το Istoselides-Rethymno.gr αποτελεί τον εξειδικευμένο βραχίονα Web Architecture της DIGIADS (www.digiads.gr), αναλαμβάνοντας ολοκληρωμένα το Local SEO στο Google Maps, τις διαφημίσεις Google & Meta Ads και την παραγωγή TikTok/Instagram Reels.",
+        text: "Αν θέλετε κάποιον να τα αναλάβει, η DIGIADS στο Ρέθυμνο κάνει κατασκευή ιστοσελίδων και e-shop, SEO, διαφήμιση σε Google και Meta και social media. Τα στοιχεία επικοινωνίας είναι στο www.digiads.gr.",
       },
     },
   ],
@@ -92,14 +92,14 @@ export default function Home() {
 
         <div className="relative z-10 container mx-auto px-6 text-center flex flex-col items-center">
           <h2 className="text-4xl md:text-6xl lg:text-8xl font-light text-white mb-6 font-montserrat tracking-tight">
-            Time to <br className="md:hidden" />
+            Θέλετε <br className="md:hidden" />
             <span className="font-black text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] via-white to-[#FFBF00]">
-              Elevate.
+              βοήθεια;
             </span>
           </h2>
 
           <p className="text-slate-400 text-lg md:text-xl font-light mb-12 max-w-2xl leading-relaxed">
-            Κάθε σπουδαίο ψηφιακό έργο στην Κρήτη ξεκινά με μια στρατηγική συζήτηση. Σχεδιάστε τη νέα σας ιστοσελίδα ή το e-shop σας μαζί με την ομάδα της{" "}
+            Αν θέλετε να το δούμε για τη δική σας επιχείρηση, μιλήστε με την ομάδα της{" "}
             <a
               href="https://www.digiads.gr"
               target="_blank"
