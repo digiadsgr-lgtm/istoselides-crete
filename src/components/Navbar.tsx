@@ -18,12 +18,10 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Web Design", href: "/web-design" },
-    { name: "SEO & Maps", href: "/seo" },
-    { name: "Tourism", href: "/tourism-marketing" },
-    { name: "Υπηρεσίες", href: "/#services" },
-    { name: "Portfolio", href: "/#portfolio" },
-    { name: "Άρθρα", href: "/arthra" },
+    { name: "Οδηγοί", href: "/arthra" },
+    { name: "Κόστος", href: "/arthra/poso-kostizei-kataskevi-istoselidas-rethymno" },
+    { name: "Έλεγχος site", href: "/#audit" },
+    { name: "Ερωτήσεις", href: "/#faq" },
   ];
 
   return (
@@ -48,10 +46,10 @@ export default function Navbar() {
             </div>
             <div className="flex flex-col">
               <span className="font-black text-lg tracking-[0.18em] text-white font-montserrat leading-none">
-                ISTOSELIDES<span className="text-[#00d9ff]">.</span>GR
+                ΙΣΤΟΣΕΛΙΔΕΣ<span className="text-[#00d9ff]"> </span>ΚΡΗΤΗ
               </span>
               <span className="text-[9px] font-mono tracking-[0.22em] text-[#FFBF00] uppercase mt-1">
-                by DIGIADS · Κρήτη
+                Οδηγός · από την DIGIADS
               </span>
             </div>
           </Link>
@@ -75,18 +73,20 @@ export default function Navbar() {
             target="_blank"
             rel="noopener"
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FFBF00]/10 border border-[#FFBF00]/30 text-[#FFBF00] hover:bg-[#FFBF00] hover:text-black text-[11px] font-mono font-bold tracking-widest uppercase transition-all duration-300"
-            title="Επίσημη Ιστοσελίδα DIGIADS — Digital Marketing & Web Design Agency Κρήτη"
+            title="DIGIADS — γραφείο ψηφιακού marketing στο Ρέθυμνο"
           >
             <span>DIGIADS.GR</span>
             <ArrowUpRight size={13} />
           </a>
 
-          <Link
-            href="/contact"
+          <a
+            href="https://www.digiads.gr/contact"
+            target="_blank"
+            rel="noopener"
             className="group relative px-6 py-2.5 rounded-full overflow-hidden bg-[#00d9ff] text-black hover:bg-white transition-colors duration-300 font-mono text-xs font-bold tracking-widest uppercase shadow-[0_0_25px_rgba(0,217,255,0.3)]"
           >
             Επικοινωνία
-          </Link>
+          </a>
         </nav>
 
         {/* Mobile Toggle */}
@@ -132,17 +132,19 @@ export default function Navbar() {
               rel="noopener"
               className="inline-flex items-center justify-center gap-2 py-3.5 rounded-full border border-[#FFBF00]/40 bg-[#FFBF00]/10 text-[#FFBF00] font-mono font-bold text-xs tracking-widest uppercase"
             >
-              <span>Επίσημος Κόμβος DIGIADS.GR</span>
+              <span>DIGIADS.GR</span>
               <ArrowUpRight size={14} />
             </a>
 
-            <Link
-              href="/contact"
+            <a
+              href="https://www.digiads.gr/contact"
+              target="_blank"
+              rel="noopener"
               onClick={() => setMobileMenuOpen(false)}
               className="text-center py-4 bg-[#00d9ff] text-black rounded-full font-bold text-xs font-mono tracking-widest uppercase"
             >
-              Επικοινωνία &amp; Προσφορά
-            </Link>
+              Επικοινωνία με την DIGIADS
+            </a>
           </motion.div>
         )}
       </AnimatePresence>
