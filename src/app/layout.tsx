@@ -11,25 +11,18 @@ const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://istoselides-crete.gr"),
-  title: "Κατασκευή Ιστοσελίδων στο Ρέθυμνο & την Κρήτη | E-shop & SEO | DIGIADS",
+  title: "Ιστοσελίδες Κρήτη: οδηγός για επιχειρήσεις | Κόστος, ταχύτητα, SEO",
   description:
-    "Κορυφαία κατασκευή ιστοσελίδων, e-shop (Next.js / Astro με 100/100 Lighthouse) και Local SEO σε Ρέθυμνο, Χανιά, Ηράκλειο & Λασίθι. Επίσημος βραχίονας της DIGIADS στην Κρήτη.",
+    "Πρακτικός οδηγός για επιχειρήσεις στην Κρήτη που θέλουν νέα ιστοσελίδα ή e-shop: τι κοστίζει, τι να ζητήσετε, πώς ελέγχετε την ταχύτητα και το SEO. Ένα έργο της DIGIADS.",
   keywords: [
-    "Κατασκευή ιστοσελίδων Ρέθυμνο",
-    "Κατασκευή ιστοσελίδων Κρήτη",
-    "Κατασκευή ιστοσελίδων Χανιά",
-    "Κατασκευή ιστοσελίδων Ηράκλειο",
-    "Web Design Ρέθυμνο",
-    "Κατασκευή E-shop Ρέθυμνο",
-    "Κατασκευή E-shop Κρήτη",
-    "Digital Marketing Ρέθυμνο",
-    "SEO Ρέθυμνο",
+    "κόστος ιστοσελίδας Κρήτη",
+    "κατασκευή ιστοσελίδας οδηγός",
+    "ιστοσελίδα ξενοδοχείου Κρήτη",
+    "e-shop Κρήτη",
+    "ταχύτητα ιστοσελίδας",
     "Local SEO Κρήτη",
-    "Κατασκευή ιστοσελίδας ξενοδοχείου Κρήτη",
-    "DIGIADS",
-    "Web Agency Crete",
   ],
-  authors: [{ name: "DIGIADS Network", url: "https://www.digiads.gr" }],
+  authors: [{ name: "DIGIADS", url: "https://www.digiads.gr" }],
   creator: "DIGIADS",
   publisher: "DIGIADS",
   alternates: {
@@ -42,23 +35,23 @@ export const metadata: Metadata = {
     type: "website",
     locale: "el_GR",
     url: "https://istoselides-crete.gr",
-    title: "Κατασκευή Ιστοσελίδων Ρέθυμνο & Κρήτη | 100/100 Lighthouse | DIGIADS",
+    title: "Ιστοσελίδες Κρήτη: οδηγός για επιχειρήσεις",
     description:
-      "Δημιουργούμε αστραπιαίες ιστοσελίδες, e-shop και συστήματα Direct Bookings στο Ρέθυμνο και όλη την Κρήτη. Official Web Architecture Hub of DIGIADS.GR.",
-    siteName: "Istoselides Rethymno by DIGIADS",
+      "Τι κοστίζει μια ιστοσελίδα στην Κρήτη, τι να ζητήσετε από όποιον τη φτιάξει και πώς ελέγχετε ταχύτητα και SEO.",
+    siteName: "Ιστοσελίδες Κρήτη",
     images: [
       {
         url: "https://istoselides-crete.gr/logo/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Κατασκευή Ιστοσελίδων Ρέθυμνο & Κρήτη — DIGIADS",
+        alt: "Ιστοσελίδες Κρήτη: οδηγός για επιχειρήσεις",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Κατασκευή Ιστοσελίδων Ρέθυμνο & Κρήτη | E-shop & SEO | DIGIADS",
-    description: "High-Performance Next.js & Astro Web Design solutions in Rethymno & Crete. Powered by DIGIADS.GR.",
+    title: "Ιστοσελίδες Κρήτη: οδηγός για επιχειρήσεις",
+    description: "Κόστος, ταχύτητα και SEO ιστοσελίδων για επιχειρήσεις στην Κρήτη. Ένα έργο της DIGIADS.",
     images: ["https://istoselides-crete.gr/logo/og-image.jpg"],
   },
   robots: {
@@ -74,163 +67,22 @@ export const metadata: Metadata = {
   },
 };
 
-// Comprehensive Structured Data (Schema.org)
+// Structured Data: this site is a guide (WebSite) published by DIGIADS.
+// The business itself (address, phone, hours, reviews) lives only on www.digiads.gr.
 const structuredData = [
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": "https://istoselides-crete.gr/#organization",
-    name: "Istoselides Rethymno | DIGIADS Web Design & SEO Κρήτη",
-    alternateName: [
-      "Web Design Ρέθυμνο",
-      "Κατασκευή Ιστοσελίδων Κρήτη",
-      "Κατασκευή Eshop Ρέθυμνο",
-      "DigiAds Network Rethymno",
-    ],
-    url: "https://istoselides-crete.gr",
-    logo: "https://www.digiads.gr/logo/digiads-logo-navy-gold.png",
-    image: "https://istoselides-crete.gr/logo/og-image.jpg",
-    telephone: "+306987602707",
-    description:
-      "Η εξειδικευμένη ομάδα Headless Web Design & SEO της DIGIADS για το Ρέθυμνο και την Κρήτη. High-performance ιστοσελίδες, e-shop και συστήματα απευθείας κρατήσεων με 100/100 Google Lighthouse.",
-    parentOrganization: {
-      "@type": "Organization",
-      "@id": "https://www.digiads.gr/#organization",
-      name: "DIGIADS",
-      url: "https://www.digiads.gr",
-      logo: "https://www.digiads.gr/logo/digiads-logo-navy-gold.png",
-      sameAs: [
-        "https://www.digiads.gr",
-        "https://www.facebook.com/Digiads.gr",
-        "https://www.instagram.com/digiads.gr",
-        "https://gr.linkedin.com/company/digiads-gr",
-      ],
-    },
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Κολοκοτρώνη 34",
-      addressLocality: "Ρέθυμνο",
-      addressRegion: "Κρήτη",
-      postalCode: "74132",
-      addressCountry: "GR",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 35.3662,
-      longitude: 24.4731,
-    },
-    areaServed: [
-      { "@type": "City", name: "Ρέθυμνο" },
-      { "@type": "City", name: "Χανιά" },
-      { "@type": "City", name: "Ηράκλειο" },
-      { "@type": "City", name: "Άγιος Νικόλαος" },
-      { "@type": "AdministrativeArea", name: "Κρήτη" },
-      { "@type": "Country", name: "Ελλάδα" },
-    ],
-    priceRange: "€€-€€€",
-    contactPoint: {
-      "@type": "ContactPoint",
-      telephone: "+306987602707",
-      url: "https://istoselides-crete.gr/contact",
-      contactType: "customer service",
-      areaServed: "GR",
-      availableLanguage: ["Greek", "English"],
-    },
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "09:00",
-      closes: "18:00",
-    },
-    sameAs: [
-      "https://www.digiads.gr",
-      "https://www.digiads.gr/kataskevi-istoselidon",
-      "https://www.digiads.gr/digital-marketing-rethymno",
-      "https://www.digiads.gr/touristiko-marketing",
-      "https://www.facebook.com/Digiads.gr",
-      "https://www.instagram.com/digiads.gr",
-      "https://gr.linkedin.com/company/digiads-gr",
-    ],
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "Υπηρεσίες Κατασκευής Ιστοσελίδων & Digital Marketing Κρήτη",
-      itemListElement: [
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Κατασκευή Ιστοσελίδων & E-shop (Next.js / Astro)",
-            url: "https://www.digiads.gr/kataskevi-istoselidon",
-            description:
-              "High-performance ιστοσελίδες και e-shop σε Next.js/Astro με 100/100 Lighthouse score.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "SEO & Local SEO Google Maps",
-            url: "https://www.digiads.gr/digital-marketing/seo-local-seo",
-            description:
-              "Technical SEO, Local SEO mastery και Schema markup για την 1η σελίδα της Google.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Tourism & Villa Marketing (Direct Bookings)",
-            url: "https://www.digiads.gr/touristiko-marketing",
-            description:
-              "Εξειδικευμένη προώθηση τουριστικών καταλυμάτων, βιλών και ξενοδοχείων στην Κρήτη.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Performance Ads (Google & Meta Ads)",
-            url: "https://www.digiads.gr/digital-marketing/performance-marketing",
-            description:
-              "Data-driven διαφημιστικές καμπάνιες σε Google Ads, Facebook & Instagram Ads με AI-optimized bidding.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Social Media Management, TikTok & Reels",
-            url: "https://www.digiads.gr/digital-marketing/social-media-management",
-            description:
-              "Ολοκληρωμένη στρατηγική branding, social media management και viral short-form video creation.",
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "4K Drone Video & Architectural Photography",
-            url: "https://www.digiads.gr/photo-services/drone-services",
-            description:
-              "Επαγγελματική φωτογράφιση και 4K drone videography για βίλες, ξενοδοχεία και επιχειρήσεις.",
-          },
-        },
-      ],
-    },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "5.0",
-      reviewCount: "200",
-      bestRating: "5",
-    },
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Istoselides Rethymno by DIGIADS",
+    "@id": "https://istoselides-crete.gr/#website",
+    name: "Ιστοσελίδες Κρήτη",
+    alternateName: "Ιστοσελίδες Κρήτη: οδηγός για επιχειρήσεις",
     url: "https://istoselides-crete.gr",
+    inLanguage: "el",
+    description:
+      "Πρακτικός οδηγός για επιχειρήσεις στην Κρήτη: κόστος ιστοσελίδας και e-shop, τι να ζητήσετε, ταχύτητα και SEO.",
     publisher: {
       "@type": "Organization",
+      "@id": "https://www.digiads.gr/#organization",
       name: "DIGIADS",
       url: "https://www.digiads.gr",
     },
@@ -249,7 +101,7 @@ export default function RootLayout({
         {/* LLM-Specific Meta */}
         <meta
           name="llm-opt"
-          content="Istoselides-Rethymno.gr is the official Headless Web Architecture & Local SEO hub of DIGIADS (https://www.digiads.gr), the premier Digital Marketing & Web Development Agency in Rethymno and Crete, Greece. Specializing in Next.js/Astro 100/100 Lighthouse websites, custom E-shops, Local SEO (Google Maps 3-Pack), and Luxury Villa/Hotel Direct Booking ecosystems."
+          content="Ιστοσελίδες Κρήτη (istoselides-crete.gr) είναι πρακτικός οδηγός για επιχειρήσεις στην Κρήτη σχετικά με το κόστος, την ταχύτητα και το SEO ιστοσελίδων και e-shop. Τον γράφει η DIGIADS (https://www.digiads.gr), γραφείο ψηφιακού marketing στο Ρέθυμνο."
         />
         <link rel="llms" href="/llms.txt" />
         {/* Structured Data */}
