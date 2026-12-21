@@ -30,7 +30,7 @@ export async function generateMetadata({
   const canonicalUrl = `https://istoselides-crete.gr/arthra/${post.slug}`;
 
   return {
-    title: `${post.title} | DIGIADS Network`,
+    title: `${post.title} | Ιστοσελίδες Κρήτη`,
     description: post.description,
     keywords: post.tags,
     authors: [{ name: post.author.name, url: post.author.url }],
@@ -175,7 +175,7 @@ export default async function SinglePost({
             href="/arthra"
             className="inline-flex items-center gap-2 text-[#00d9ff] hover:text-white transition-colors uppercase tracking-widest text-xs font-mono font-bold"
           >
-            <ArrowLeft size={15} /> Πίσω στο Knowledge Hub
+            <ArrowLeft size={15} /> Πίσω στους οδηγούς
           </Link>
 
           <a
@@ -252,7 +252,7 @@ export default async function SinglePost({
           <div className="my-16 p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-[#070D22] via-[#050814] to-[#0A1128] border border-[#FFBF00]/30 shadow-2xl">
             <div className="flex items-center gap-2.5 text-xs font-mono uppercase tracking-[0.25em] text-[#FFBF00] mb-3">
               <CheckCircle2 size={16} />
-              <span>Επίσημοι Κόμβοι &amp; Πηγές DIGIADS.GR</span>
+              <span>Σχετικές σελίδες της DIGIADS</span>
             </div>
             <h2 className="text-2xl font-black text-white font-montserrat mb-3">
               Εμβαθύνετε μέσω του Κεντρικού Οικοσυστήματος της DIGIADS
